@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise 💌</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#ffe6f0,#ff4d6d);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial,sans-serif;
+}
+
+.container{
+  width:90%;
+  max-width:380px;
+  text-align:center;
+}
+
+.hidden{display:none}
+
+.box{
+  background:rgba(255,255,255,0.25);
+  padding:20px;
+  border-radius:16px;
+}
+
+input,button{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:none;
+  border-radius:8px;
+  font-size:1rem;
+}
+
+button{
+  background:#ff6b81;
+  color:white;
+}
+
+/* Heart */
+.heart{
+  font-size:42px;
+  color:#ff4d8d;
+  margin:20px 0;
+}
+
+/* Letter */
+.letter{
+  background:#ff4d6d;
+  color:white;
+  padding:18px;
+  border-radius:12px;
+  margin-top:20px;
+  white-space:pre-wrap;
+  text-align:right;
+  line-height:1.7;
+  font-size:0.95rem;
+
+  /* Scrollable area */
+  max-height:70vh;
+  width:100%;
+  overflow-y:auto;
+  scroll-behavior: smooth;
+}
+
+/* Title */
+.letter-title{
+  text-align:center;
+  font-family:"Brush Script MT","Comic Sans MS",cursive;
+  font-size:1.1rem;
+  margin-bottom:16px;
+  letter-spacing:1px;
+}
+
+/* Arabic poetry spacing ONLY */
+.poetry-line{
+  display:block;
+  margin-bottom:10px;
+  line-height:1.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="login" class="box">
+  <h2>✨ What’s the magic word? ✨</h2>
+  <input id="password" type="password" placeholder="Password">
+  <button id="unlock">Unlock</button>
+</div>
+
+<div id="heartScreen" class="hidden">
+  <div class="heart">💖</div>
+  <div>I love you</div>
+  <button id="openLetter">Open Letter</button>
+</div>
+
+<div id="letterScreen" class="hidden letter">
+
+<div class="letter-title">🎟 Kol Sana Wenty Tayeba 🎟</div>
+
+<!-- English / Arabizi part (NO poetry spacing, use <br> for line breaks) -->
+Kol sana wenty tayeba ya 2amarrrrrrrrrr<br>
+enty msh mota5ayela ana far7an ad eh<br>
+seebek men kol el 5ena2at<br>
+w kol mara makontesh tay2ek feeha<br>
+3ady el denya betemshy<br>
+<br>
+bas begad enty msh mota5ayela<br>
+el far7a el madfoona feya<br>
+kaman kaman kaman<br>
+<br>
+enty hatshoofy w tekra2y deeh<br>
+abl el hedeya<br>
+leh hates2aly؟<br>
+3shan mazagy<br>
+<br>
+w 3a fekra<br>
+ana a3at keteer fash5 ba3melo<br>
+ana te3ebt wel code<br>
+makansh rady yezbot<br>
+<br>
+bas e7na malna<br>
+el mohem eno zabat<br>
+now eno deeh your moment<br>
+<br>
+fa ya 2amar<br>
+kol el 3ayez 2a2olhoolek<br>
+kol sana wenty tayebaaaaaa<br>
+<br>
+w law 7ad estagra2<br>
+bas yebawaz el youm<br>
+hatla2eeny ana mawgood<br>
+ya3ny 3eb ya bata<br>
+
+<br><br>
+
+<!-- Arabic part (WITH poetry spacing) -->
+<span class="poetry-line">حياتي 💖</span>
+<span class="poetry-line">أنت الحكاية اللي ما تخلص،</span>
+<span class="poetry-line">والأمان اللي يسكن القلب.</span>
+
+<br>
+
+<span class="poetry-line">فكان اليوم عيد فكان اليوم ميلاد حبيبي</span>
+<span class="poetry-line">فا في هواه اقتل و في جماله ازوب</span>
+<span class="poetry-line">فكانت نور عيني يبرق فجعلت لحبيبي قلبي و لم يخيب بل برق</span>
+<span class="poetry-line">و في نفسهي زاد سكته فاز بحبيبي بداخله يشجعه</span>
+<span class="poetry-line">و كان غافلا بتقثيره عليه</span>
+<span class="poetry-line">فكان فضل حبيبي علي كفضل القمر على سائر الكواكب</span>
+<span class="poetry-line">و كانت دموعه لؤلؤ و كان قلبي على دموعه ينجرح</span>
+<span class="poetry-line">فان تدمع عينه بقطل قلبي</span>
+<span class="poetry-line">و كانت حياويته تلون الورود لون في الحسن لا يتاخر</span>
+<span class="poetry-line">فاغار على حبيبي من ريح الشتاء و بنوره تفيد حياتي</span>
+<span class="poetry-line">فكانت عيونه تنير الهوا</span>
+<span class="poetry-line">فطل الهوا من نظرات حبيبي</span>
+<span class="poetry-line">و ان كان حبيبي اميره فلا تعتزر</span>
+<span class="poetry-line">و ان اخطقت ترتكب بملها ولا تعتزر</span>
+<span class="poetry-line">فليس هناك بشئ تتاسف له</span>
+<span class="poetry-line">فهل من مكانن لتحتويه</span>
+<span class="poetry-line">و ان هناك جمالا لتحتويه</span>
+
+</div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+const PASSWORD = "301210";
+
+const login = document.getElementById("login");
+const password = document.getElementById("password");
+const unlock = document.getElementById("unlock");
+const heartScreen = document.getElementById("heartScreen");
+const openLetter = document.getElementById("openLetter");
+const letterScreen = document.getElementById("letterScreen");
+
+unlock.addEventListener("click", () => {
+  if(password.value === PASSWORD){
+    login.classList.add("hidden");
+    heartScreen.classList.remove("hidden");
+  } else {
+    alert("Wrong password 💔");
+  }
+});
+
+openLetter.addEventListener("click", () => {
+  heartScreen.classList.add("hidden");
+  letterScreen.classList.remove("hidden");
+});
+
+});
+</script>
+
+</body>
+</html>
